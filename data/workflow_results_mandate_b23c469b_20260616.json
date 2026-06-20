@@ -1,0 +1,437 @@
+{
+  "user_input": "Find 25 commercial cleaning companies in Ontario",
+  "steps": {
+    "1_mandate_intake": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "mandate_name": "Find 25 commercial cleaning companies in Ontario",
+      "mandate_type": "buy-side",
+      "industry": "commercial cleaning",
+      "geography": [
+        "Ontario"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "target_lead_count": 25,
+      "company_size": {
+        "revenue_min": null,
+        "revenue_max": null,
+        "employees_min": null,
+        "employees_max": null
+      },
+      "contact_titles": [],
+      "exclusions": [],
+      "campaign_goal": "book acquisition conversation",
+      "budget_limit": null,
+      "notes": "",
+      "created_at": "2026-06-16T00:43:41.111052",
+      "status": "ready",
+      "saved": true
+    },
+    "2_icp_builder": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "industry": "commercial cleaning",
+      "mandate_type": "buy-side",
+      "primary_icp": {
+        "industry": "commercial cleaning, janitorial, facility services",
+        "revenue_min": 2000000,
+        "revenue_max": 50000000,
+        "employees_min": 10,
+        "employees_max": 100,
+        "years_in_business": 5,
+        "geography": "Ontario, Canada",
+        "structure": "owner-operated, private company",
+        "stage": "established, stable growth"
+      },
+      "decision_makers": {
+        "titles": [
+          "Owner",
+          "General Manager",
+          "Operations Manager",
+          "Director of Operations"
+        ],
+        "authority": "budget approval, acquisition discussions",
+        "pain_points": [
+          "Operational complexity",
+          "Scaling challenges",
+          "Exit strategy planning",
+          "Multi-location management"
+        ]
+      },
+      "buying_signals": [
+        "Multiple locations / expansion attempts",
+        "Recent hiring spree or consolidation",
+        "Local market player (not national chain)",
+        "Service areas expanding beyond home base"
+      ],
+      "secondary_icps": [
+        "Multi-unit, family-owned operators",
+        "Regional consolidators with acquisition plans",
+        "Private equity backed businesses"
+      ],
+      "exclusions": [
+        "Franchises (complex ownership structure)",
+        "One-person operations (too small)",
+        "Residential-only cleaning (different economics)",
+        "National chains (unlikely to sell)"
+      ],
+      "search_keywords": [
+        "commercial cleaning companies Ontario",
+        "facility services Ontario",
+        "janitorial companies Ontario",
+        "building maintenance Ontario",
+        "cleaning contractor Ontario"
+      ],
+      "notes": "ICP built for commercial cleaning mandate type",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "3_lead_source_planner": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "source_plan": {
+        "primary_source": "apify_google_maps",
+        "apify_actor": "compass/crawler-google-places",
+        "search_queries": [
+          "commercial cleaning companies Ontario",
+          "janitorial services Ontario",
+          "facility cleaning Ontario",
+          "building maintenance Ontario"
+        ],
+        "expected_results": "100-300",
+        "email_enrichment_source": "lemlist",
+        "email_enrichment_triggers": {
+          "use_when": "Google Maps result has no email",
+          "skip_for": "Tier 3 leads (not worth the cost)"
+        },
+        "email_verification_source": "consulti",
+        "backup_verification": "millionverifier",
+        "estimated_cost": {
+          "apify": 3.5,
+          "email_enrichment": 15.0,
+          "email_verification": 10.0,
+          "total": 28.5
+        }
+      },
+      "phase_1_mode": "mock_all_sources",
+      "notes": "Phase 1: All sources mocked, no real API calls",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "4_existing_lead_check": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "total_existing_records": 0,
+      "by_tier": {
+        "tier_1": 0,
+        "tier_2": 0,
+        "tier_3": 0,
+        "rejected": 0
+      },
+      "existing_leads": [],
+      "recommendation": "No existing records found. Proceed with full scrape for 25 leads.",
+      "cost_savings": 0.0
+    },
+    "5_apify_google_maps_scraper": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "source": "apify_google_maps",
+      "phase": "1_mock",
+      "search_queries": [
+        "commercial cleaning companies Ontario",
+        "janitorial services Ontario",
+        "facility cleaning Ontario",
+        "building maintenance Ontario"
+      ],
+      "leads_found": 25,
+      "leads_inserted": 24,
+      "leads": [
+        {
+          "company_name": "Premier Cleaning Solutions",
+          "website": "premierclean.ca",
+          "city": "Toronto",
+          "contact_name": "Patricia Moore",
+          "email": "patricia.moore@premierclean.ca"
+        },
+        {
+          "company_name": "Sparkling Clean Services",
+          "website": "sparklingclean.ca",
+          "city": "Ottawa",
+          "contact_name": "John Smith",
+          "email": "john.smith@sparklingclean.ca"
+        },
+        {
+          "company_name": "EcoClean Ontario",
+          "website": "ecoclean-on.ca",
+          "city": "Hamilton",
+          "contact_name": "Emma Williams",
+          "email": "emma.williams@ecoclean-on.ca"
+        },
+        {
+          "company_name": "Industrial Maintenance Corp",
+          "website": "indmaint.ca",
+          "city": "Mississauga",
+          "contact_name": "Emma Wilson",
+          "email": "emma.wilson@indmaint.ca"
+        },
+        {
+          "company_name": "Professional Building Care",
+          "website": "procarebuilding.ca",
+          "city": "London",
+          "contact_name": "Sarah Smith",
+          "email": "sarah.smith@procarebuilding.ca"
+        }
+      ],
+      "errors": [],
+      "cost": 3.5,
+      "status": "success",
+      "note": "Mock scrape: 24 leads inserted (Phase 1)"
+    },
+    "6_email_verification": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "verification_source": "consulti_mock",
+      "phase": "1_mock",
+      "total_emails": 24,
+      "verified": 24,
+      "status_breakdown": {
+        "valid": 17,
+        "catch_all": 1,
+        "risky": 4,
+        "invalid": 1,
+        "unknown": 1
+      },
+      "campaign_eligible": 17,
+      "excluded": 7,
+      "status": "success",
+      "note": "Mock verification: 24 emails verified, 17 eligible for campaign"
+    },
+    "7_lead_deduplication": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "total_before": 10,
+      "duplicates_found": 0,
+      "total_after": 10,
+      "deduped_by": {
+        "email": 0,
+        "domain": 0,
+        "phone": 0,
+        "name_city": 0
+      },
+      "status": "success",
+      "note": "Dedup check: 0 potential duplicates identified"
+    },
+    "8_lead_scoring": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "total_scored": 10,
+      "tier_1": 8,
+      "tier_2": 2,
+      "tier_3": 0,
+      "rejected": 0,
+      "scoring_factors": {
+        "icp_fit": 35,
+        "geography_fit": 15,
+        "company_size_fit": 15,
+        "contact_quality": 10,
+        "email_quality": 10,
+        "source_confidence": 10,
+        "strategic_relevance": 5
+      },
+      "status": "success",
+      "note": "Scored 10 leads: 8 Tier 1, 2 Tier 2, 0 Tier 3, 0 rejected"
+    },
+    "9_best_lead_research": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "tier_1_researched": 8,
+      "research_completed": [
+        {
+          "company": "SmartClean Services",
+          "notes": {
+            "founding": "2010-2015",
+            "employees": "30-50",
+            "revenue": "$5M-$10M",
+            "news": "Expanded operations to 2-3 locations in past 2 years",
+            "angle": "Regional consolidation opportunity",
+            "fit_reason": "Growing regional player, owner-operated, acquisition-ready profile",
+            "company": "SmartClean Services",
+            "company_id": "C8EBF1E855741F06BB6F9E2CD7D21DC8"
+          }
+        },
+        {
+          "company": "EcoClean Ontario",
+          "notes": {
+            "founding": "2012-2018",
+            "employees": "15-35",
+            "revenue": "$2M-$6M",
+            "news": "New service lines or geographic markets",
+            "angle": "Market expansion partnership",
+            "fit_reason": "Diversifying service offerings, ready for scale",
+            "company": "EcoClean Ontario",
+            "company_id": "F3D2CF328E595ACCE91250051A0AC44E"
+          }
+        },
+        {
+          "company": "Metro Cleaning Systems",
+          "notes": {
+            "founding": "2005-2010",
+            "employees": "40-60",
+            "revenue": "$8M-$15M",
+            "news": "Leadership team expansion",
+            "angle": "Acquisition and consolidation",
+            "fit_reason": "Mature, professional operation, likely thinking about exit",
+            "company": "Metro Cleaning Systems",
+            "company_id": "7CBF198B05DAA3106E80A655F2DF8595"
+          }
+        },
+        {
+          "company": "Industrial Maintenance Corp",
+          "notes": {
+            "founding": "2010-2015",
+            "employees": "30-50",
+            "revenue": "$5M-$10M",
+            "news": "Expanded operations to 2-3 locations in past 2 years",
+            "angle": "Regional consolidation opportunity",
+            "fit_reason": "Growing regional player, owner-operated, acquisition-ready profile",
+            "company": "Industrial Maintenance Corp",
+            "company_id": "77AF235D59CBA515F4DF9D8D9A454D60"
+          }
+        },
+        {
+          "company": "Total Facility Services",
+          "notes": {
+            "founding": "2010-2015",
+            "employees": "30-50",
+            "revenue": "$5M-$10M",
+            "news": "Expanded operations to 2-3 locations in past 2 years",
+            "angle": "Regional consolidation opportunity",
+            "fit_reason": "Growing regional player, owner-operated, acquisition-ready profile",
+            "company": "Total Facility Services",
+            "company_id": "879B0DB59349D63710C990844DAABA9A"
+          }
+        },
+        {
+          "company": "Pure Solutions Janitorial",
+          "notes": {
+            "founding": "2010-2015",
+            "employees": "30-50",
+            "revenue": "$5M-$10M",
+            "news": "Expanded operations to 2-3 locations in past 2 years",
+            "angle": "Regional consolidation opportunity",
+            "fit_reason": "Growing regional player, owner-operated, acquisition-ready profile",
+            "company": "Pure Solutions Janitorial",
+            "company_id": "873471AF0804E97B1B9063CB62FC15F3"
+          }
+        },
+        {
+          "company": "Premier Cleaning Solutions",
+          "notes": {
+            "founding": "2005-2010",
+            "employees": "40-60",
+            "revenue": "$8M-$15M",
+            "news": "Leadership team expansion",
+            "angle": "Acquisition and consolidation",
+            "fit_reason": "Mature, professional operation, likely thinking about exit",
+            "company": "Premier Cleaning Solutions",
+            "company_id": "4DB14796D91CAECCEA36CEE4E4410768"
+          }
+        },
+        {
+          "company": "Sparkling Clean Services",
+          "notes": {
+            "founding": "2008-2012",
+            "employees": "20-40",
+            "revenue": "$3M-$8M",
+            "news": "Recent hiring for management positions",
+            "angle": "Multi-unit platform build",
+            "fit_reason": "Scaling operations, likely exploring growth strategies",
+            "company": "Sparkling Clean Services",
+            "company_id": "D72FB99CEF1C9248FCEFBCF94EE40EBE"
+          }
+        }
+      ],
+      "status": "success",
+      "note": "Researched 8 Tier 1 leads"
+    },
+    "10_cold_email_strategy": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "mandate_type": "buy-side",
+      "campaign_strategy": {
+        "audience": "Tier 1 + top Tier 2 leads (20-30 prospects)",
+        "goal": "Book 30-minute discovery call about business growth/consolidation",
+        "offer_angle": "Help regional operators build multi-unit empires",
+        "cta": "I'd love to share how we've helped similar operators scale faster",
+        "objections": [
+          {
+            "objection": "We're not interested in acquisitions",
+            "response": "No pressure\u2014this is for operators exploring growth strategies"
+          },
+          {
+            "objection": "Too busy right now",
+            "response": "Quick 20 min call, totally respect your time"
+          },
+          {
+            "objection": "Who are you?",
+            "response": "We've helped regional consolidators in your market"
+          }
+        ],
+        "compliance": [
+          "CASL required (Canadian recipients)",
+          "Unsubscribe link mandatory",
+          "Personal relationship preferred"
+        ]
+      },
+      "email_sequence_count": 3,
+      "sequence_timing": {
+        "email_1": "Day 0 (send)",
+        "email_2": "Day 5 (follow-up)",
+        "email_3": "Day 12 (final)"
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "11_cold_email_copywriting": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "sequence": {
+        "email_1": {
+          "day": 0,
+          "subject_variants": [
+            "Quick question about {company}'s growth plans",
+            "Opportunity for {company} to consolidate in {region}"
+          ],
+          "body": "Hi {first_name},\n\nI noticed {company} has expanded to multiple locations across {region}. That kind of growth suggests you're thinking about scale.\n\nWe work with regional operators like you on consolidation strategies\u2014not as investors, just advisors.\n\nWould you have 20 minutes this week to chat about what's working in your market right now?\n\nBest,\n[Your Name]",
+          "cta": "Book a call"
+        },
+        "email_2": {
+          "day": 5,
+          "subject": "Re: {company} growth strategy",
+          "body": "Hi {first_name},\n\nJust following up in case the first email got buried. No pressure\u2014just wanted to make sure you saw it.\n\nWe've worked with similar operators in {region}, and I'd love to share one case study when you have a moment.\n\nLet me know if this is a good time to chat.\n\nBest,\n[Your Name]",
+          "cta": "Schedule a follow-up"
+        },
+        "email_3": {
+          "day": 12,
+          "subject": "Last message\u2014no hard feelings",
+          "body": "Hi {first_name},\n\nOne last outreach. I realize you might not be in acquisition/consolidation mode right now, and that's totally fine.\n\nIf anything changes, feel free to reach out. Happy to help however we can.\n\nBest,\n[Your Name]",
+          "cta": "One last message"
+        }
+      },
+      "personalization_fields": [
+        "{first_name}",
+        "{company}",
+        "{region}",
+        "{title}"
+      ],
+      "compliance": {
+        "casl_compliant": true,
+        "unsubscribe_required": true,
+        "requires_personal_relationship": true
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "12_smartlead_campaign_deploy": {
+      "mandate_id": "mandate_b23c469b_20260616",
+      "campaign_id": "campaign_85958299_20260616",
+      "status": "success",
+      "phase": "1_mock",
+      "leads_uploaded": 10,
+      "tier_1_count": 10,
+      "tier_2_count": 0,
+      "requires_approval": true,
+      "message": "Campaign created (PAUSED). Ready for approval. 10 leads queued (10 Tier 1, 0 Tier 2).",
+      "warning": "\u26a0\ufe0f CRITICAL: Campaign is in PAUSED mode. Manual approval required before launch.",
+      "next_step": "Mark must review and approve before campaign launches."
+    }
+  },
+  "status": "success"
+}

@@ -1,0 +1,379 @@
+{
+  "user_input": "Find 50 gym owners in Toronto",
+  "steps": {
+    "1_mandate_intake": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "mandate_name": "Find 50 gym owners in Toronto",
+      "mandate_type": "buy-side",
+      "industry": "fitness",
+      "geography": [
+        "Toronto",
+        "Ontario"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "target_lead_count": 50,
+      "company_size": {
+        "revenue_min": null,
+        "revenue_max": null,
+        "employees_min": null,
+        "employees_max": null
+      },
+      "contact_titles": [],
+      "exclusions": [],
+      "campaign_goal": "book acquisition conversation",
+      "budget_limit": null,
+      "notes": "",
+      "created_at": "2026-06-16T03:37:59.476189",
+      "status": "ready",
+      "saved": true
+    },
+    "2_icp_builder": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "industry": "fitness",
+      "mandate_type": "buy-side",
+      "primary_icp": {
+        "industry": "gyms, fitness centers, wellness clubs",
+        "revenue_min": 500000,
+        "revenue_max": 5000000,
+        "employees_min": 5,
+        "employees_max": 50,
+        "years_in_business": 3,
+        "geography": "Ontario, Canada",
+        "structure": "owner-operated, independent",
+        "stage": "growth stage, profitable"
+      },
+      "decision_makers": {
+        "titles": [
+          "Owner",
+          "General Manager",
+          "Founder"
+        ],
+        "authority": "business strategy, partnership decisions",
+        "pain_points": [
+          "Member acquisition",
+          "Retention challenges",
+          "Facility expansion",
+          "Technology integration"
+        ]
+      },
+      "buying_signals": [
+        "Recently expanded or renovated",
+        "High member churn",
+        "Multiple location growth",
+        "Social media / online marketing presence"
+      ],
+      "secondary_icps": [],
+      "exclusions": [
+        "Corporate fitness chains",
+        "Franchise locations",
+        "Non-profitable operations"
+      ],
+      "search_keywords": [
+        "gyms Ontario",
+        "fitness centers Ontario",
+        "personal training studios",
+        "wellness clubs Ontario"
+      ],
+      "notes": "ICP built for fitness mandate type",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "3_lead_source_planner": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "source_plan": {
+        "primary_source": "apify_google_maps",
+        "apify_actor": "compass/crawler-google-places",
+        "search_queries": [
+          "gyms Ontario",
+          "fitness centers Ontario",
+          "personal training studios",
+          "wellness clubs Ontario"
+        ],
+        "expected_results": "50-150",
+        "email_enrichment_source": "lemlist",
+        "email_enrichment_triggers": {
+          "use_when": "Google Maps result has no email",
+          "skip_for": "Tier 3 leads"
+        },
+        "email_verification_source": "consulti",
+        "backup_verification": "millionverifier",
+        "estimated_cost": {
+          "apify": 3.5,
+          "email_enrichment": 10.0,
+          "email_verification": 8.0,
+          "total": 21.5
+        }
+      },
+      "phase_1_mode": "mock_all_sources",
+      "notes": "Phase 1: All sources mocked, no real API calls",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "4_existing_lead_check": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "total_existing_records": 0,
+      "by_tier": {
+        "tier_1": 0,
+        "tier_2": 0,
+        "tier_3": 0,
+        "rejected": 0
+      },
+      "existing_leads": [],
+      "recommendation": "No existing records found. Proceed with full scrape for 50 leads.",
+      "cost_savings": 0.0
+    },
+    "5_apify_google_maps_scraper": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "source": "apify_google_maps",
+      "phase": "1_mock",
+      "search_queries": [
+        "gyms Ontario",
+        "fitness centers Ontario",
+        "personal training studios",
+        "wellness clubs Ontario"
+      ],
+      "leads_found": 50,
+      "leads_inserted": 49,
+      "leads": [
+        {
+          "company_name": "FitHub Toronto",
+          "website": "fithubtoronto.ca",
+          "city": "Toronto",
+          "contact_name": "John Miller",
+          "email": "john.miller@fithubtoronto.ca"
+        },
+        {
+          "company_name": "Peak Performance Fitness",
+          "website": "peakfitness.ca",
+          "city": "Mississauga",
+          "contact_name": "David Davis",
+          "email": "david.davis@peakfitness.ca"
+        },
+        {
+          "company_name": "Strength & Wellness Club",
+          "website": "strengthwellness.ca",
+          "city": "Brampton",
+          "contact_name": "Patricia Brown",
+          "email": "patricia.brown@strengthwellness.ca"
+        },
+        {
+          "company_name": "Elite Athletic Center",
+          "website": "eliteathletic.ca",
+          "city": "Hamilton",
+          "contact_name": "James Williams",
+          "email": "james.williams@eliteathletic.ca"
+        },
+        {
+          "company_name": "Community Fitness Hub",
+          "website": "communityfitness.ca",
+          "city": "London",
+          "contact_name": "Sarah Miller",
+          "email": "sarah.miller@communityfitness.ca"
+        }
+      ],
+      "errors": [],
+      "cost": 3.5,
+      "status": "success",
+      "note": "Mock scrape: 49 leads inserted (Phase 1)"
+    },
+    "6_email_verification": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "verification_source": "consulti_mock",
+      "phase": "1_mock",
+      "total_emails": 49,
+      "verified": 49,
+      "status_breakdown": {
+        "valid": 38,
+        "catch_all": 4,
+        "risky": 1,
+        "invalid": 1,
+        "unknown": 5
+      },
+      "campaign_eligible": 38,
+      "excluded": 11,
+      "status": "success",
+      "note": "Mock verification: 49 emails verified, 38 eligible for campaign"
+    },
+    "7_lead_deduplication": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "total_before": 5,
+      "duplicates_found": 0,
+      "total_after": 5,
+      "deduped_by": {
+        "email": 0,
+        "domain": 0,
+        "phone": 0,
+        "name_city": 0
+      },
+      "status": "success",
+      "note": "Dedup check: 0 potential duplicates identified"
+    },
+    "8_lead_scoring": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "total_scored": 5,
+      "tier_1": 4,
+      "tier_2": 1,
+      "tier_3": 0,
+      "rejected": 0,
+      "scoring_factors": {
+        "icp_fit": 35,
+        "geography_fit": 15,
+        "company_size_fit": 15,
+        "contact_quality": 10,
+        "email_quality": 10,
+        "source_confidence": 10,
+        "strategic_relevance": 5
+      },
+      "status": "success",
+      "note": "Scored 5 leads: 4 Tier 1, 1 Tier 2, 0 Tier 3, 0 rejected"
+    },
+    "9_best_lead_research": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "tier_1_researched": 4,
+      "research_completed": [
+        {
+          "company": "Elite Athletic Center",
+          "notes": {
+            "founding": "2012-2018",
+            "employees": "15-35",
+            "revenue": "$2M-$6M",
+            "news": "New service lines or geographic markets",
+            "angle": "Market expansion partnership",
+            "fit_reason": "Diversifying service offerings, ready for scale",
+            "company": "Elite Athletic Center",
+            "company_id": "589CE5164719E7C20DFB25C40BE1AEDD"
+          }
+        },
+        {
+          "company": "FitHub Toronto",
+          "notes": {
+            "founding": "2008-2012",
+            "employees": "20-40",
+            "revenue": "$3M-$8M",
+            "news": "Recent hiring for management positions",
+            "angle": "Multi-unit platform build",
+            "fit_reason": "Scaling operations, likely exploring growth strategies",
+            "company": "FitHub Toronto",
+            "company_id": "9A435541C739B4946B22D3BE91B93E04"
+          }
+        },
+        {
+          "company": "Peak Performance Fitness",
+          "notes": {
+            "founding": "2008-2012",
+            "employees": "20-40",
+            "revenue": "$3M-$8M",
+            "news": "Recent hiring for management positions",
+            "angle": "Multi-unit platform build",
+            "fit_reason": "Scaling operations, likely exploring growth strategies",
+            "company": "Peak Performance Fitness",
+            "company_id": "421D5AFC389820CA37A6D739139709B9"
+          }
+        },
+        {
+          "company": "Strength & Wellness Club",
+          "notes": {
+            "founding": "2012-2018",
+            "employees": "15-35",
+            "revenue": "$2M-$6M",
+            "news": "New service lines or geographic markets",
+            "angle": "Market expansion partnership",
+            "fit_reason": "Diversifying service offerings, ready for scale",
+            "company": "Strength & Wellness Club",
+            "company_id": "0E30D4A8E4B0B2E7715B14FE53EFFD42"
+          }
+        }
+      ],
+      "status": "success",
+      "note": "Researched 4 Tier 1 leads"
+    },
+    "10_cold_email_strategy": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "mandate_type": "buy-side",
+      "campaign_strategy": {
+        "audience": "Tier 1 + top Tier 2 leads (20-30 prospects)",
+        "goal": "Book 30-minute discovery call about business growth/consolidation",
+        "offer_angle": "Help regional operators build multi-unit empires",
+        "cta": "I'd love to share how we've helped similar operators scale faster",
+        "objections": [
+          {
+            "objection": "We're not interested in acquisitions",
+            "response": "No pressure\u2014this is for operators exploring growth strategies"
+          },
+          {
+            "objection": "Too busy right now",
+            "response": "Quick 20 min call, totally respect your time"
+          },
+          {
+            "objection": "Who are you?",
+            "response": "We've helped regional consolidators in your market"
+          }
+        ],
+        "compliance": [
+          "CASL required (Canadian recipients)",
+          "Unsubscribe link mandatory",
+          "Personal relationship preferred"
+        ]
+      },
+      "email_sequence_count": 3,
+      "sequence_timing": {
+        "email_1": "Day 0 (send)",
+        "email_2": "Day 5 (follow-up)",
+        "email_3": "Day 12 (final)"
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "11_cold_email_copywriting": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "sequence": {
+        "email_1": {
+          "day": 0,
+          "subject_variants": [
+            "Quick question about {company}'s growth plans",
+            "Opportunity for {company} to consolidate in {region}"
+          ],
+          "body": "Hi {first_name},\n\nI noticed {company} has expanded to multiple locations across {region}. That kind of growth suggests you're thinking about scale.\n\nWe work with regional operators like you on consolidation strategies\u2014not as investors, just advisors.\n\nWould you have 20 minutes this week to chat about what's working in your market right now?\n\nBest,\n[Your Name]",
+          "cta": "Book a call"
+        },
+        "email_2": {
+          "day": 5,
+          "subject": "Re: {company} growth strategy",
+          "body": "Hi {first_name},\n\nJust following up in case the first email got buried. No pressure\u2014just wanted to make sure you saw it.\n\nWe've worked with similar operators in {region}, and I'd love to share one case study when you have a moment.\n\nLet me know if this is a good time to chat.\n\nBest,\n[Your Name]",
+          "cta": "Schedule a follow-up"
+        },
+        "email_3": {
+          "day": 12,
+          "subject": "Last message\u2014no hard feelings",
+          "body": "Hi {first_name},\n\nOne last outreach. I realize you might not be in acquisition/consolidation mode right now, and that's totally fine.\n\nIf anything changes, feel free to reach out. Happy to help however we can.\n\nBest,\n[Your Name]",
+          "cta": "One last message"
+        }
+      },
+      "personalization_fields": [
+        "{first_name}",
+        "{company}",
+        "{region}",
+        "{title}"
+      ],
+      "compliance": {
+        "casl_compliant": true,
+        "unsubscribe_required": true,
+        "requires_personal_relationship": true
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "12_smartlead_campaign_deploy": {
+      "mandate_id": "mandate_dc24da31_20260616",
+      "campaign_id": "campaign_9464b410_20260616",
+      "status": "success",
+      "phase": "1_mock",
+      "leads_uploaded": 5,
+      "tier_1_count": 5,
+      "tier_2_count": 0,
+      "requires_approval": true,
+      "message": "Campaign created (PAUSED). Ready for approval. 5 leads queued (5 Tier 1, 0 Tier 2).",
+      "warning": "\u26a0\ufe0f CRITICAL: Campaign is in PAUSED mode. Manual approval required before launch.",
+      "next_step": "Mark must review and approve before campaign launches."
+    }
+  },
+  "status": "success"
+}

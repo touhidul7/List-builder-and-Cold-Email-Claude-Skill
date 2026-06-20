@@ -1,0 +1,297 @@
+{
+  "user_input": "Find 25 commercial cleaning companies in Ontario",
+  "steps": {
+    "1_mandate_intake": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "mandate_name": "Find 25 commercial cleaning companies in Ontario",
+      "mandate_type": "buy-side",
+      "industry": "commercial cleaning",
+      "geography": [
+        "Ontario"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "target_lead_count": 25,
+      "company_size": {
+        "revenue_min": null,
+        "revenue_max": null,
+        "employees_min": null,
+        "employees_max": null
+      },
+      "contact_titles": [],
+      "exclusions": [],
+      "campaign_goal": "book acquisition conversation",
+      "budget_limit": null,
+      "notes": "",
+      "created_at": "2026-06-16T00:41:28.678140",
+      "status": "ready",
+      "saved": true
+    },
+    "2_icp_builder": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "industry": "commercial cleaning",
+      "mandate_type": "buy-side",
+      "primary_icp": {
+        "industry": "commercial cleaning, janitorial, facility services",
+        "revenue_min": 2000000,
+        "revenue_max": 50000000,
+        "employees_min": 10,
+        "employees_max": 100,
+        "years_in_business": 5,
+        "geography": "Ontario, Canada",
+        "structure": "owner-operated, private company",
+        "stage": "established, stable growth"
+      },
+      "decision_makers": {
+        "titles": [
+          "Owner",
+          "General Manager",
+          "Operations Manager",
+          "Director of Operations"
+        ],
+        "authority": "budget approval, acquisition discussions",
+        "pain_points": [
+          "Operational complexity",
+          "Scaling challenges",
+          "Exit strategy planning",
+          "Multi-location management"
+        ]
+      },
+      "buying_signals": [
+        "Multiple locations / expansion attempts",
+        "Recent hiring spree or consolidation",
+        "Local market player (not national chain)",
+        "Service areas expanding beyond home base"
+      ],
+      "secondary_icps": [
+        "Multi-unit, family-owned operators",
+        "Regional consolidators with acquisition plans",
+        "Private equity backed businesses"
+      ],
+      "exclusions": [
+        "Franchises (complex ownership structure)",
+        "One-person operations (too small)",
+        "Residential-only cleaning (different economics)",
+        "National chains (unlikely to sell)"
+      ],
+      "search_keywords": [
+        "commercial cleaning companies Ontario",
+        "facility services Ontario",
+        "janitorial companies Ontario",
+        "building maintenance Ontario",
+        "cleaning contractor Ontario"
+      ],
+      "notes": "ICP built for commercial cleaning mandate type",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "3_lead_source_planner": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "source_plan": {
+        "primary_source": "apify_google_maps",
+        "apify_actor": "compass/crawler-google-places",
+        "search_queries": [
+          "commercial cleaning companies Ontario",
+          "janitorial services Ontario",
+          "facility cleaning Ontario",
+          "building maintenance Ontario"
+        ],
+        "expected_results": "100-300",
+        "email_enrichment_source": "lemlist",
+        "email_enrichment_triggers": {
+          "use_when": "Google Maps result has no email",
+          "skip_for": "Tier 3 leads (not worth the cost)"
+        },
+        "email_verification_source": "consulti",
+        "backup_verification": "millionverifier",
+        "estimated_cost": {
+          "apify": 3.5,
+          "email_enrichment": 15.0,
+          "email_verification": 10.0,
+          "total": 28.5
+        }
+      },
+      "phase_1_mode": "mock_all_sources",
+      "notes": "Phase 1: All sources mocked, no real API calls",
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "4_existing_lead_check": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "total_existing_records": 0,
+      "by_tier": {
+        "tier_1": 0,
+        "tier_2": 0,
+        "tier_3": 0,
+        "rejected": 0
+      },
+      "existing_leads": [],
+      "recommendation": "No existing records found. Proceed with full scrape for 25 leads.",
+      "cost_savings": 0.0
+    },
+    "5_apify_google_maps_scraper": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "source": "apify_google_maps",
+      "phase": "1_mock",
+      "search_queries": [
+        "commercial cleaning companies Ontario",
+        "janitorial services Ontario",
+        "facility cleaning Ontario",
+        "building maintenance Ontario"
+      ],
+      "leads_found": 0,
+      "leads_inserted": 0,
+      "leads": [],
+      "errors": [
+        "integer division or modulo by zero"
+      ],
+      "cost": 3.5,
+      "status": "error"
+    },
+    "6_email_verification": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "verification_source": "consulti_mock",
+      "phase": "1_mock",
+      "total_emails": 0,
+      "verified": 0,
+      "status_breakdown": {
+        "valid": 0,
+        "catch_all": 0,
+        "risky": 0,
+        "invalid": 0,
+        "unknown": 0
+      },
+      "campaign_eligible": 0,
+      "excluded": 0,
+      "status": "success",
+      "note": "Mock verification: 0 emails verified, 0 eligible for campaign"
+    },
+    "7_lead_deduplication": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "total_before": 0,
+      "duplicates_found": 0,
+      "total_after": 0,
+      "deduped_by": {
+        "email": 0,
+        "domain": 0,
+        "phone": 0,
+        "name_city": 0
+      },
+      "status": "success",
+      "note": "Dedup check: 0 potential duplicates identified"
+    },
+    "8_lead_scoring": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "total_scored": 0,
+      "tier_1": 0,
+      "tier_2": 0,
+      "tier_3": 0,
+      "rejected": 0,
+      "scoring_factors": {
+        "icp_fit": 35,
+        "geography_fit": 15,
+        "company_size_fit": 15,
+        "contact_quality": 10,
+        "email_quality": 10,
+        "source_confidence": 10,
+        "strategic_relevance": 5
+      },
+      "status": "success",
+      "note": "Scored 0 leads: 0 Tier 1, 0 Tier 2, 0 Tier 3, 0 rejected"
+    },
+    "9_best_lead_research": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "tier_1_researched": 0,
+      "research_completed": [],
+      "status": "success",
+      "note": "Researched 0 Tier 1 leads"
+    },
+    "10_cold_email_strategy": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "mandate_type": "buy-side",
+      "campaign_strategy": {
+        "audience": "Tier 1 + top Tier 2 leads (20-30 prospects)",
+        "goal": "Book 30-minute discovery call about business growth/consolidation",
+        "offer_angle": "Help regional operators build multi-unit empires",
+        "cta": "I'd love to share how we've helped similar operators scale faster",
+        "objections": [
+          {
+            "objection": "We're not interested in acquisitions",
+            "response": "No pressure\u2014this is for operators exploring growth strategies"
+          },
+          {
+            "objection": "Too busy right now",
+            "response": "Quick 20 min call, totally respect your time"
+          },
+          {
+            "objection": "Who are you?",
+            "response": "We've helped regional consolidators in your market"
+          }
+        ],
+        "compliance": [
+          "CASL required (Canadian recipients)",
+          "Unsubscribe link mandatory",
+          "Personal relationship preferred"
+        ]
+      },
+      "email_sequence_count": 3,
+      "sequence_timing": {
+        "email_1": "Day 0 (send)",
+        "email_2": "Day 5 (follow-up)",
+        "email_3": "Day 12 (final)"
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "11_cold_email_copywriting": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "sequence": {
+        "email_1": {
+          "day": 0,
+          "subject_variants": [
+            "Quick question about {company}'s growth plans",
+            "Opportunity for {company} to consolidate in {region}"
+          ],
+          "body": "Hi {first_name},\n\nI noticed {company} has expanded to multiple locations across {region}. That kind of growth suggests you're thinking about scale.\n\nWe work with regional operators like you on consolidation strategies\u2014not as investors, just advisors.\n\nWould you have 20 minutes this week to chat about what's working in your market right now?\n\nBest,\n[Your Name]",
+          "cta": "Book a call"
+        },
+        "email_2": {
+          "day": 5,
+          "subject": "Re: {company} growth strategy",
+          "body": "Hi {first_name},\n\nJust following up in case the first email got buried. No pressure\u2014just wanted to make sure you saw it.\n\nWe've worked with similar operators in {region}, and I'd love to share one case study when you have a moment.\n\nLet me know if this is a good time to chat.\n\nBest,\n[Your Name]",
+          "cta": "Schedule a follow-up"
+        },
+        "email_3": {
+          "day": 12,
+          "subject": "Last message\u2014no hard feelings",
+          "body": "Hi {first_name},\n\nOne last outreach. I realize you might not be in acquisition/consolidation mode right now, and that's totally fine.\n\nIf anything changes, feel free to reach out. Happy to help however we can.\n\nBest,\n[Your Name]",
+          "cta": "One last message"
+        }
+      },
+      "personalization_fields": [
+        "{first_name}",
+        "{company}",
+        "{region}",
+        "{title}"
+      ],
+      "compliance": {
+        "casl_compliant": true,
+        "unsubscribe_required": true,
+        "requires_personal_relationship": true
+      },
+      "created_at": "2026-06-16T00:00:00Z"
+    },
+    "12_smartlead_campaign_deploy": {
+      "mandate_id": "mandate_f3a757b0_20260616",
+      "campaign_id": "campaign_8bf70147_20260616",
+      "status": "success",
+      "phase": "1_mock",
+      "leads_uploaded": 0,
+      "tier_1_count": 0,
+      "tier_2_count": 0,
+      "requires_approval": true,
+      "message": "Campaign created (PAUSED). Ready for approval. 0 leads queued (0 Tier 1, 0 Tier 2).",
+      "warning": "\u26a0\ufe0f CRITICAL: Campaign is in PAUSED mode. Manual approval required before launch.",
+      "next_step": "Mark must review and approve before campaign launches."
+    }
+  },
+  "status": "success"
+}
